@@ -1,0 +1,12 @@
+[
+  {
+    "id": "t1",
+    "name": "Summarize",
+    "prompt": "Summarize the following text in 3 bullet points."
+  },
+  {
+    "id": "t2",
+    "name": "Explain Like I'm 5",
+    "prompt": "Explain this concept like I'm 5 years old."
+  }
+]

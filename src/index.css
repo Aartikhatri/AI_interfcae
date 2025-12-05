@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Enable dark mode using data-theme */
+@custom-variant dark ([data-theme="dark"] &);
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* Your custom body dark theme */
+[data-theme="dark"] body {
+  @apply bg-gray-900 text-gray-100;
+}

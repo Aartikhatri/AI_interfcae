@@ -1,0 +1,17 @@
+[
+  {
+    "id": "gpt-3.5",
+    "name": "GPT-3.5",
+    "description": "Fast, cost-effective conversational model."
+  },
+  {
+    "id": "gpt-4",
+    "name": "GPT-4",
+    "description": "Larger context and better reasoning."
+  },
+  {
+    "id": "claude",
+    "name": "Anthropic Claude",
+    "description": "Safety-focused assistant."
+  }
+]
